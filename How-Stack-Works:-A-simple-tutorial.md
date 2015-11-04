@@ -8,7 +8,7 @@ and
 
 2. Words
 
-**Data** is what in most other languages is called value. For example, numbers, strings, bools, and lists are all data. You write data in a Stack program the same way you do in most other programming languages. Strings are enclosed in double quotes `"this is a string`, numbers are written just like normal `3.14159` `123456789`, bools are written as lowercase `true` and `false`, and an empty list is written like `[]` (Currently, there are no list literals, but they are planned to come soon.) When Stack comes across data, it just adds it to the data stack to be used by a word.
+**Data** is what in most other languages is called value. For example, numbers, strings, bools, and lists are all data. You write data in a Stack program the same way you do in most other programming languages. Strings are enclosed in double quotes `"this is a string`, numbers are written just like normal `3.14159` `123456789`, bools are written as `True` and `False`, and an empty list is written like `[]` (Currently, there are no list literals, but they are planned to come soon.) When Stack comes across data, it just adds it to the data stack to be used by a word.
 
 The closest analogue to **Words** in traditional languages are functions, although there are some key differences. Functions have explicit inputs and outputs, while in Stack a words input and output is implicit. For example, in Python one could call a function like this: `eggs, ham = spam(1,"spam",3)` 
 
