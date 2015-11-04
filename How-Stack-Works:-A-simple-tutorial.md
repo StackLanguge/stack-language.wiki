@@ -12,19 +12,19 @@ and
 
 The closest analogue to **Words** in traditional languages are functions, although there are some key differences. Functions have explicit inputs and outputs, while in Stack a words input and output is implicit. For example, in Python one could call a function like this: `eggs, ham = spam(1,"spam",3)` 
 
-In Stack one would write the previous as `1 "spam" 3 spam` Note that there is no syntax for specifying the inputs or outputs of the word - the word pops off whatever input it needs from the stack, and pushes whatever output it produces back onto the stack. In this case, whatever output was stored in the eggs and ham variables in the Python version would have been pushed onto the stack in the Stack version.
+In Stack one would write the previous as `1 'spam' 3 spam` Note that there is no syntax for specifying the inputs or outputs of the word - the word pops off whatever input it needs from the stack, and pushes whatever output it produces back onto the stack. In this case, whatever output was stored in the eggs and ham variables in the Python version would have been pushed onto the stack in the Stack version.
 
 **Hello, World!**
 
 Here is a simple hello world program in Stack:
 
-`"Hello, World!" print`
+`'Hello, World!' print`
 
 When run, this program prints the message "Hello, World!"
 
 Let's trace through this example.
 
-1. Stack finds the string "Hello, World!". Since a string is data, Stack pushes it onto the data stack.
+1. Stack finds the string 'Hello, World!'. Since a string is data, Stack pushes it onto the data stack.
 2. Stack finds the print word. Since this is a word, Stack runs it. The print word takes one input off of the data stack, displays it, and pushes nothing onto the data stack for output.
 3. This is the end of the program, so Stack is done.
 
